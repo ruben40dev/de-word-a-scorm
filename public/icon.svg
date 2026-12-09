@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="32" fill="#FFFFFF" />
+  <rect x="3" y="3" width="122" height="122" rx="29" stroke="#E2E8F0" stroke-width="2" />
+  <!-- Word blue card -->
+  <rect x="20" y="30" width="46" height="68" rx="10" fill="#185ABD" />
+  <path d="M31 49H55M31 61H55M31 73H47" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" />
+  <!-- Arrow bridge -->
+  <path d="M58 64H72" stroke="#5F6368" stroke-width="4" stroke-linecap="round" />
+  <path d="M67 58L74 64L67 70" stroke="#5F6368" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- SCORM / Moodle orange cube/package -->
+  <rect x="74" y="36" width="36" height="56" rx="10" fill="#F98012" />
+  <path d="M92 48L102 54V66L92 72L82 66V54L92 48Z" fill="#FFFFFF" fill-opacity="0.95" />
+  <path d="M92 48V60M92 60L102 54M92 60L82 54" stroke="#F98012" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

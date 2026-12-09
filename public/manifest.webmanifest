@@ -1,0 +1,18 @@
+{
+  "name": "De Word a SCORM",
+  "short_name": "Word a SCORM",
+  "description": "Convierte manuales Word (.docx) o SCORM (.zip) en paquetes SCORM 1.2 y 2004 con editor visual y emulador Moodle en vivo.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F8FAFD",
+  "theme_color": "#1A73E8",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
